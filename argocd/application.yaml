@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<username>/webapp-gitops.git
+    repoURL: https://github.com/maryoussef149-cell/webapp-gitops.git
     targetRevision: main
     path: charts/webapp-stack
     helm:
